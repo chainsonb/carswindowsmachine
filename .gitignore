@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build output
+build/
+dist/
+pip-wheel-metadata/
+
+# Local secrets and logs
+.env
+.env.*
+!.env.example
+*.log
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+
+# Other Files
+options.json
+
+# Local Windows VM media and state
+isos/*.iso
+vm-storage/*
+!vm-storage/.gitkeep

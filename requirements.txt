@@ -1,0 +1,7 @@
+# TrevVM dependencies
+# Python 3.9 or newer is required by Textual
+textual>=8.2.8,<9.0.0
+docker
+requests
+psutil
+py-cpuinfo
