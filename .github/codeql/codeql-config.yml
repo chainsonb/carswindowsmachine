@@ -1,0 +1,22 @@
+name: TrevVM CodeQL Configuration
+
+disable-default-queries: false
+
+queries:
+  - uses: security-extended
+
+
+paths-ignore:
+  - "**/.git/**"
+  - "**/.github/dependabot.yml"
+  - "**/.venv/**"
+  - "**/venv/**"
+  - "**/env/**"
+  - "**/node_modules/**"
+  - "**/__pycache__/**"
+  - "**/.pytest_cache/**"
+  - "**/build/**"
+  - "**/dist/**"
+  - "**/*.min.js"
+  - "**/*.map"
+
